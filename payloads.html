@@ -73,9 +73,11 @@
                                 <a href="index.html" class="nav-link dropdown-toggle " data-bs-toggle="dropdown" >Module</a>
                                 <div class="dropdown-menu m-0 bg-secondary rounded-0">
                                     <a href="index.html" class="dropdown-item">Overview</a>
-                                    <a href="index.html" class="dropdown-item">Mission objectives</a>
-                                    <a href="index.html" class="dropdown-item">Architecture</a>
-                                    <a href="index.html" class="dropdown-item">Subsystems</a>
+                                    <a href="index.html" class="dropdown-item">Mode 1 - Science Mode</a>
+                                    <a href="index.html" class="dropdown-item">Mode 2 - Propulsion Mode
+</a>
+                                    <a href="index.html" class="dropdown-item">Mode 3 - PP swap Mode
+</a>
                                   
                                 </div>
                             </div>
@@ -111,7 +113,7 @@
             SNOW-MAN – Observation Payload Module
         </h3>
         <p class="fs-5 text-white mb-4">
-            Space Near-earth Observation Work-module - Modular Adaptable Nodeframe
+           High-stability, modular observation hub with multi-mission payload support
         </p>
     </div>
 </div>
@@ -156,9 +158,11 @@
                                 <a href="#" class="nav-link dropdown-toggle " data-bs-toggle="dropdown" >Module</a>
                                 <div class="dropdown-menu m-0 bg-secondary rounded-0">
                                     <a href="index.html" class="dropdown-item">Overview</a>
-                                    <a href="index.html" class="dropdown-item">Mission objectives</a>
-                                    <a href="index.html" class="dropdown-item">Architecture</a>
-                                    <a href="index.html" class="dropdown-item">Subsystems</a>
+                                    <a href="index.html" class="dropdown-item">Mode 1 - Science Mode</a>
+                                    <a href="index.html" class="dropdown-item">Mode 2 - Propulsion Mode
+</a>
+                                    <a href="index.html" class="dropdown-item">Mode 3 - PP swap Mode
+</a>
                                   
                                 </div>
                             </div>
@@ -227,11 +231,12 @@ A Modular Payload Module for Earth Observation, Astronomy, and Planetary Science
 </h1>
 
 </h1>
+Multi-mission observation hub: Earth Observation + Astrophysics + Planetary Sciences
+Plug-and-play payload accommodation through standardized power/data/HK/thermal
+interfaces
+Stable, controlled environment (thermal, contamination, jitter-aware architecture)
 
-                       The SNOW-MAN (Space Near-earth Observation Work-module - Modular Adaptable Nodeframe) 
-is a modular observation hub designed for micro space stations. It hosts multiple 
-scientific payloads for Earth observation, deep-space astronomy, and planetary science, 
-providing power, thermal control, data handling, and pointing services.
+
                         <div class="tab-class bg-secondary p-4">
                           
                             <div class="tab-content">
@@ -243,8 +248,15 @@ providing power, thermal control, data handling, and pointing services.
                                                    
 
                                                     <p class="mb-4">
-The Observation Payload Module (SNOW-MAN) is a versatile platform designed to host scientific instruments for Earth observation, deep-space exploration, and planetary science. It provides power, thermal management, data handling, and precise pointing, letting researchers focus entirely on their instruments.
-
+OP Service Bus (Octagon Pod): central support platform hosting all module support
+subsystems
+Designed and pre-provisioned to support up to 8 Payload Pods (PP) total (current
+configuration uses 4, remaining capacity enables future mission growth)
+Payload Pods (PP): modular instruments/slots mounted on OP and optional trusses
+<p>- PP1: SAR (ICEYE)</p>
+<p>- PP3: EO optical payload (consortium)</p>
+<p>- PP2 + PP4: future payload slots (EO or astronomy)</p>
+ 
 </p>
 
                                                     <div class="d-flex align-items-center justify-content-start">
@@ -278,63 +290,127 @@ The Observation Payload Module (SNOW-MAN) is a versatile platform designed to ho
             <!-- Payload 1: SAR Earth Observation -->
             <div class="col-md-6 col-lg-6 col-xl-3">
                 <div class="service-item">
-                    <!-- <img src="img/payload-sar.jpg" class="img-fluid w-100" alt="SAR Payload"> -->
-                    <div class="service-link">
+                     <h4>SAR payload</h4>
+                    <!-- <div class="service-link">
                         <a href="#" class="h4 mb-0">SAR Earth Observation</a>
-                    </div>
+                    </div> -->
                 </div>
+               
                 <p class="my-4">
                     Payload-Pad 1 contains a Synthetic Aperture Radar (SAR) instrument from ICEYE. 
-                    It can scan large areas of the Earth's surface with high resolution and is oriented along one axis.
+                    SAR technical data:
+                    <p>70cm resolution</p>
+                    <p>30km x 80 km Field of View</p>
+                    <p>Up to 2.7°/s antenna rotation speed</p>
+
+
+
                 </p>
             </div>
 
             <!-- Payload 2: Deep Space Exploration -->
             <div class="col-md-6 col-lg-6 col-xl-3">
                 <div class="service-item">
+                    <h4 class="mb-3">Deep Space payload</h4>
                     <!-- <img src="img/payload-deepspace.jpg" class="img-fluid w-100" alt="Deep Space Payload"> -->
-                    <div class="service-link">
-                        <a href="#" class="h4 mb-0">Deep Space Exploration</a>
-                    </div>
+                    <!-- <div class="service-link">
+                        <a href="#" class="h4 mb-0">Deep Space payload </a>
+                    </div> -->
                 </div>
                 <p class="my-4">
-                    Payload-Pad 2 is an empty pod ready for customers performing deep-space missions. 
-                    It offers precise pointing for long-duration observations while in Earth eclipse.
+                    
+                    The P.P.-2 is a sellable payload pod for
+Deep Space intruments
+Possible Science :
+Exoplanet transits on bright stars
+Stellar flares; transients
+Opportunistic (bright targets only).
+P.P.-2 capabilities :
+<p> * Oriented to deep space when the station is in Earth’s eclispe</p>
+<p>* 2-axis Gimbal for long pointing</p>
+<p> * 0.0025° precision</p>
+<p>* Deep space instrument environment conditioning</p>
+ 
                 </p>
             </div>
 
             <!-- Payload 3: Earth Observation & Planetary Science -->
             <div class="col-md-6 col-lg-6 col-xl-3">
                 <div class="service-item">
+                    <h4 class="mb-3">Earth Observation</h4>
                     <!-- <img src="img/payload-earth.jpg" class="img-fluid w-100" alt="Earth Observation Payload"> -->
-                    <div class="service-link">
-                        <a href="#" class="h4 mb-0">Earth Observation & Planetary Science</a>
-                    </div>
+                    <!-- <div class="service-link">
+                        <a href="#" class="h4 mb-0">Earth Observation </a>
+                    </div> -->
                 </div>
+                
                 <p class="my-4">
-                    Payload-Pad 3 carries two instruments from PlanetLabs: PlanetScope (multispectral imaging) and SkySat. 
-                    These instruments monitor Earth and contribute to planetary science research.
+                    The P.P.-3 contains 2 optical payload
+for Earth observation.
+P.P.-3 capabilities :
+<p>* 2-axis orientation (0.1° precision)</p>
+<p>* Pointing possibility (2.7°/s)</p>
+<p>* Multispectral Analysis (3-5m resolution with 4-8 bands)</p>
+
+<p>* Broad-scale monitoring: agriculture, vegetation health, land use change,and environmental trends</p>
+
+<p>* High-Resolution Imaging (0.5-0.8m)</p>
+<p>* panchromatic/multispectral imagery</p>
                 </p>
             </div>
 
             <!-- Payload 4: Customer Earth Observation -->
             <div class="col-md-6 col-lg-6 col-xl-3">
                 <div class="service-item">
+                     <h4 class="mb-3">Earth Observation</h4>
                     <!-- <img src="img/payload-customer.jpg" class="img-fluid w-100" alt="Customer Payload"> -->
-                    <div class="service-link">
-                        <a href="#" class="h4 mb-0">Customer Earth Observation</a>
-                    </div>
+                    <!-- <div class="service-link">
+                        <a href="#" class="h4 mb-0"> Earth Observation</a>
+                    </div> -->
                 </div>
                 <p class="my-4">
-                    Payload-Pad 4 is available for customers wanting to perform Earth observation missions. 
-                    It is designed to be compatible with different instruments and provides full support systems.
+                   
+                    The P.P.-4 is a sellable pod for Earth
+observation instruments.
+P.P.-4 capabilities :
+<p>* 2-axis orientation (0.1° precision)</p>
+<p>* Pointing possibility (2.7°/s)</p>
+<p>* High data standards flexibility</p>
+<p>* Power up to 1500W</p>
                 </p>
             </div>
 
         </div>
+  <div class="tab-class bg-secondary p-4">
+                          
+                            <div class="tab-content">
+                                <div id="tab-1" class="tab-pane fade show p-0 active">
+                                    <div class="row">
+                                        <div class="col-12">
+                                            <div class="d-flex">
+                                                <div class="text-start my-auto">
+                                                   
 
+                                                    <p class="mb-4">
+Size : 500mm x 500mm x 1000mm
+<p>Data : Ethernet, SerDes, SpaceWire, RS422/RS232, CAN2.0B, I2C/SPI</p>
+Power : 5 - 28 V, up to 1500 W per pod (limited usage if > 500 W)
+
+</p>
+
+                                                    <div class="d-flex align-items-center justify-content-start">
+                                                        <a class="btn-hover-bg btn btn-primary text-white py-2 px-4" href="#details">Read More</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                      
+                            </div>
+                        </div>
         <!-- Read More Button -->
-      
+      <p></p>
 
     </div>
 </div>
